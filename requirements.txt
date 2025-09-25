@@ -1,0 +1,5 @@
+memory_profiler
+numba
+numpy
+scipy
+torch==2.*

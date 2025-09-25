@@ -1,0 +1,17 @@
+include LICENSE.txt
+include README.rst
+include CHANGELOG.rst
+include requirements.txt
+
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+
+include lmlp/_version_.py
+include examples/input_lmlp.py
+include examples/descriptor/*
+include examples/episodic_memory/*
+include examples/supplemental_potential/*
+include tests/resources/lmlp/generalization/*
+include tests/resources/lmlp/generalization/test_3.pt/*
+include tests/resources/lmlp_calculator/*
+include tools/*.py
